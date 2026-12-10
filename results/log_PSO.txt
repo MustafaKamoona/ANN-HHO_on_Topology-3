@@ -1,0 +1,10 @@
+PSO trial 1: P=505.60 kW  Vv=0  Iv=0  conv=16  evals=42  t=67.8s
+PSO trial 2: P=506.57 kW  Vv=0  Iv=0  conv=10  evals=42  t=70.8s
+PSO trial 3: P=505.01 kW  Vv=0  Iv=0  conv=1  evals=42  t=68.0s
+PSO trial 4: P=507.65 kW  Vv=0  Iv=37.5  conv=20  evals=42  t=66.0s
+PSO trial 5: P=504.40 kW  Vv=0  Iv=0  conv=1  evals=42  t=67.4s
+PSO trial 6: P=506.01 kW  Vv=0  Iv=35.5  conv=20  evals=42  t=66.6s
+PSO trial 7: P=505.12 kW  Vv=0  Iv=0  conv=1  evals=42  t=65.6s
+PSO trial 8: P=504.49 kW  Vv=0  Iv=0  conv=1  evals=42  t=65.4s
+PSO trial 9: P=504.90 kW  Vv=0  Iv=0  conv=1  evals=42  t=65.8s
+PSO trial 10: P=504.79 kW  Vv=0  Iv=0  conv=1  evals=42  t=65.0s

@@ -1,0 +1,1526 @@
+{
+ "Uncoord.": {
+  "Scenario-1": {
+   "avg_p_kw": 374.6682637069189,
+   "energy_kwh": 8992.038328966053,
+   "avg_absq_kvar": 169.83771712946404,
+   "v_viol_V": 0.0,
+   "i_viol_A": 12.884217147171938,
+   "feasible": false,
+   "dt_score": 34030768332908.84,
+   "dt_vviol": 0.0,
+   "dt_cviol": 34.030767958240574
+  },
+  "Scenario-2": {
+   "avg_p_kw": 509.6596356598412,
+   "energy_kwh": 12231.831255836189,
+   "avg_absq_kvar": 229.23448104036652,
+   "v_viol_V": 0.0,
+   "i_viol_A": 55.62214808895101,
+   "feasible": false,
+   "dt_score": 298049334772530.56,
+   "dt_vviol": 0.0,
+   "dt_cviol": 298.04933426287096
+  },
+  "Scenario-3": {
+   "avg_p_kw": 506.6665481669367,
+   "energy_kwh": 12159.997156006482,
+   "avg_absq_kvar": 176.1651353112684,
+   "v_viol_V": 0.0,
+   "i_viol_A": 42.3329401612379,
+   "feasible": false,
+   "dt_score": 128496904165742.44,
+   "dt_vviol": 0.0,
+   "dt_cviol": 128.49690365907588
+  },
+  "Scenario-4": {
+   "avg_p_kw": 506.9134788767553,
+   "energy_kwh": 12165.923493042126,
+   "avg_absq_kvar": 137.67210818469692,
+   "v_viol_V": 0.0,
+   "i_viol_A": 66.43162017332457,
+   "feasible": false,
+   "dt_score": 150439017196891.6,
+   "dt_vviol": 0.0,
+   "dt_cviol": 150.43901668997813
+  }
+ },
+ "Ch3-HHO": {
+  "Scenario-1": {
+   "avg_p_kw": 369.67533202593665,
+   "energy_kwh": 8872.207968622479,
+   "avg_absq_kvar": 114.92254171825327,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 369675.3320259361,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  },
+  "Scenario-2": {
+   "avg_p_kw": 506.25983285300737,
+   "energy_kwh": 12150.235988472177,
+   "avg_absq_kvar": 175.80779397701272,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 506259.8328530059,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  },
+  "Scenario-3": {
+   "avg_p_kw": 503.35020169600233,
+   "energy_kwh": 12080.404840704055,
+   "avg_absq_kvar": 123.10788719802885,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 503350.2016960059,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  },
+  "Scenario-4": {
+   "avg_p_kw": 503.70049097059973,
+   "energy_kwh": 12088.811783294395,
+   "avg_absq_kvar": 85.02064127952295,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 503700.4909706021,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  }
+ },
+ "Ch3-PSO": {
+  "Scenario-1": {
+   "avg_p_kw": 371.49245647563504,
+   "energy_kwh": 8915.818955415241,
+   "avg_absq_kvar": 154.2944189222597,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 371492.4564756378,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  },
+  "Scenario-2": {
+   "avg_p_kw": 508.6648708848274,
+   "energy_kwh": 12207.956901235859,
+   "avg_absq_kvar": 215.77823955906854,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.21757059694073178,
+   "feasible": false,
+   "dt_score": 217571105604.40894,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.21757059693953806
+  },
+  "Scenario-3": {
+   "avg_p_kw": 504.90294617088705,
+   "energy_kwh": 12117.67070810129,
+   "avg_absq_kvar": 162.41620370487394,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 504902.94617088843,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  },
+  "Scenario-4": {
+   "avg_p_kw": 504.687585278075,
+   "energy_kwh": 12112.5020466738,
+   "avg_absq_kvar": 123.88918535140387,
+   "v_viol_V": 0.0,
+   "i_viol_A": 0.0,
+   "feasible": true,
+   "dt_score": 504687.58527807397,
+   "dt_vviol": 0.0,
+   "dt_cviol": 0.0
+  }
+ },
+ "PSO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.82720214933136,
+    "energy_kwh": 8923.852851583952,
+    "avg_absq_kvar": 101.55401362739234,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371827.2021493341,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.2242232126621,
+    "energy_kwh": 12197.38135710389,
+    "avg_absq_kvar": 162.17419371458715,
+    "v_viol_V": 0.0,
+    "i_viol_A": 7.655320685016136,
+    "feasible": false,
+    "dt_score": 7655321193235.357,
+    "dt_vviol": 0.0,
+    "dt_cviol": 7.655320685011134
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.2843516181821,
+    "energy_kwh": 12126.82443883637,
+    "avg_absq_kvar": 109.44590900929232,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505284.35161818523,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.60065416794225,
+    "energy_kwh": 12134.415700030613,
+    "avg_absq_kvar": 71.34077025008904,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505600.65416793944,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 373.24484612770766,
+    "energy_kwh": 8957.876307064984,
+    "avg_absq_kvar": 144.93626762119,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 373244.8461277052,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 509.8909876544175,
+    "energy_kwh": 12237.383703706018,
+    "avg_absq_kvar": 206.31546580716892,
+    "v_viol_V": 0.0,
+    "i_viol_A": 16.615603907746276,
+    "feasible": false,
+    "dt_score": 43244563880785.96,
+    "dt_vviol": 0.0,
+    "dt_cviol": 43.24456337089498
+   },
+   "Scenario-3": {
+    "avg_p_kw": 506.5304082612407,
+    "energy_kwh": 12156.729798269778,
+    "avg_absq_kvar": 153.234035337216,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506530.40826123947,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 506.56507292939614,
+    "energy_kwh": 12157.561750305507,
+    "avg_absq_kvar": 114.93520796371854,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506565.0729294018,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.1898232257946,
+    "energy_kwh": 8908.55575741907,
+    "avg_absq_kvar": 233.91493451415948,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371189.82322579814,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.00489218983796,
+    "energy_kwh": 12192.11741255611,
+    "avg_absq_kvar": 295.47604039448834,
+    "v_viol_V": 0.0,
+    "i_viol_A": 24.012731271262624,
+    "feasible": false,
+    "dt_score": 40278502721681.125,
+    "dt_vviol": 0.0,
+    "dt_cviol": 40.278502213676234
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.83224526208795,
+    "energy_kwh": 12115.97388629011,
+    "avg_absq_kvar": 242.27269535382896,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504832.2452620796,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.01032470585426,
+    "energy_kwh": 12120.247792940501,
+    "avg_absq_kvar": 203.8313740465097,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505010.32470585784,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 375.00951981402034,
+    "energy_kwh": 9000.228475536487,
+    "avg_absq_kvar": 67.83936088256543,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 375009.5198140173,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 510.05223324261715,
+    "energy_kwh": 12241.253597822812,
+    "avg_absq_kvar": 95.00068021181389,
+    "v_viol_V": 0.0,
+    "i_viol_A": 67.20138762760166,
+    "feasible": false,
+    "dt_score": 173501288755736.12,
+    "dt_vviol": 0.0,
+    "dt_cviol": 173.5012882456839
+   },
+   "Scenario-3": {
+    "avg_p_kw": 507.27936774332375,
+    "energy_kwh": 12174.70482583977,
+    "avg_absq_kvar": 55.66241813062187,
+    "v_viol_V": 0.0,
+    "i_viol_A": 21.7669681053967,
+    "feasible": false,
+    "dt_score": 42454944249344.58,
+    "dt_vviol": 0.0,
+    "dt_cviol": 42.45494374206521
+   },
+   "Scenario-4": {
+    "avg_p_kw": 507.64670453871616,
+    "energy_kwh": 12183.520908929187,
+    "avg_absq_kvar": 37.81508481881394,
+    "v_viol_V": 0.0,
+    "i_viol_A": 37.531772433988635,
+    "feasible": false,
+    "dt_score": 37531772941633.41,
+    "dt_vviol": 0.0,
+    "dt_cviol": 37.5317724339867
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.98419269786797,
+    "energy_kwh": 8903.620624748832,
+    "avg_absq_kvar": 190.9445797814534,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370984.19269787084,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.878393262529,
+    "energy_kwh": 12189.081438300695,
+    "avg_absq_kvar": 252.37292585981083,
+    "v_viol_V": 0.0,
+    "i_viol_A": 28.467468151714,
+    "feasible": false,
+    "dt_score": 53743825063890.15,
+    "dt_vviol": 0.0,
+    "dt_cviol": 53.74382455601176
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.4218853205618,
+    "energy_kwh": 12106.125247693482,
+    "avg_absq_kvar": 199.0753156121393,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504421.8853205624,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.4036726623897,
+    "energy_kwh": 12105.688143897352,
+    "avg_absq_kvar": 160.58757364025,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504403.6726623925,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.6328848200818,
+    "energy_kwh": 8919.189235681964,
+    "avg_absq_kvar": 69.63509313096088,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371632.88482008106,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.4516952056314,
+    "energy_kwh": 12202.840684935152,
+    "avg_absq_kvar": 96.60320794125553,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 508451.6952056365,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.61328779621306,
+    "energy_kwh": 12134.718907109114,
+    "avg_absq_kvar": 58.546218626382576,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505613.2877962121,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 506.00555682668397,
+    "energy_kwh": 12144.133363840416,
+    "avg_absq_kvar": 40.49141404726254,
+    "v_viol_V": 0.0,
+    "i_viol_A": 27.77372257374566,
+    "feasible": false,
+    "dt_score": 35472166441120.14,
+    "dt_vviol": 0.0,
+    "dt_cviol": 35.47216593511459
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 372.21330354022996,
+    "energy_kwh": 8933.119284965518,
+    "avg_absq_kvar": 108.801295848226,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 372213.3035402307,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.7933279958385,
+    "energy_kwh": 12211.039871900124,
+    "avg_absq_kvar": 169.34286868935706,
+    "v_viol_V": 0.0,
+    "i_viol_A": 16.738840214437573,
+    "feasible": false,
+    "dt_score": 16738840723259.209,
+    "dt_vviol": 0.0,
+    "dt_cviol": 16.73884021446588
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.23062612513667,
+    "energy_kwh": 12125.535027003281,
+    "avg_absq_kvar": 116.18653613901864,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505230.62612513633,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.11855313648425,
+    "energy_kwh": 12122.845275275622,
+    "avg_absq_kvar": 77.77511963844165,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505118.553136485,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.9258653741434,
+    "energy_kwh": 8902.220768979441,
+    "avg_absq_kvar": 140.70562606516157,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370925.86537414213,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.6692423817205,
+    "energy_kwh": 12184.061817161291,
+    "avg_absq_kvar": 201.76813169400117,
+    "v_viol_V": 0.0,
+    "i_viol_A": 5.24767321514787,
+    "feasible": false,
+    "dt_score": 6907496610153.644,
+    "dt_vviol": 0.0,
+    "dt_cviol": 6.9074961024844015
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.3910403839047,
+    "energy_kwh": 12105.384969213714,
+    "avg_absq_kvar": 148.71763795462067,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504391.0403839066,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.49369507925064,
+    "energy_kwh": 12107.848681902016,
+    "avg_absq_kvar": 110.40143727160647,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504493.6950792545,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.2818777387344,
+    "energy_kwh": 8910.765065729625,
+    "avg_absq_kvar": 167.7813535262587,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371281.87773873034,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.75654395321226,
+    "energy_kwh": 12186.157054877094,
+    "avg_absq_kvar": 228.76802378772229,
+    "v_viol_V": 0.0,
+    "i_viol_A": 31.737072897560665,
+    "feasible": false,
+    "dt_score": 65097485035173.22,
+    "dt_vviol": 0.0,
+    "dt_cviol": 65.09748452741667
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.68107295585395,
+    "energy_kwh": 12112.345750940494,
+    "avg_absq_kvar": 175.9186674745247,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504681.0729558556,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.90481937051584,
+    "energy_kwh": 12117.71566489238,
+    "avg_absq_kvar": 137.72595575294488,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504904.8193705154,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.8816027549878,
+    "energy_kwh": 8925.158466119707,
+    "avg_absq_kvar": 115.87812781011957,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371881.60275498545,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.95607701211253,
+    "energy_kwh": 12190.945848290701,
+    "avg_absq_kvar": 176.2754459582662,
+    "v_viol_V": 0.0,
+    "i_viol_A": 18.258206360477743,
+    "feasible": false,
+    "dt_score": 23962373718150.152,
+    "dt_vviol": 0.0,
+    "dt_cviol": 23.962373210194073
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.70123436643445,
+    "energy_kwh": 12112.829624794427,
+    "avg_absq_kvar": 123.33225094193922,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504701.23436643294,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.7878088634738,
+    "energy_kwh": 12114.907412723373,
+    "avg_absq_kvar": 85.05682902872668,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504787.80886346713,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  }
+ ],
+ "HHO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.57206038842475,
+    "energy_kwh": 8869.729449322194,
+    "avg_absq_kvar": 115.3674317875959,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369572.06038842135,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.16434468419993,
+    "energy_kwh": 12147.9442724208,
+    "avg_absq_kvar": 176.28618837236482,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506164.34468420054,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.30279070429617,
+    "energy_kwh": 12079.266976903107,
+    "avg_absq_kvar": 123.6110082880928,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503302.7907042983,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.68781128196076,
+    "energy_kwh": 12088.50747076706,
+    "avg_absq_kvar": 85.54251501220362,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503687.81128195586,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.4679240452273,
+    "energy_kwh": 8891.230177085456,
+    "avg_absq_kvar": 162.52028636048215,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370467.9240452254,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.00484540471706,
+    "energy_kwh": 12168.116289713209,
+    "avg_absq_kvar": 223.44711554810553,
+    "v_viol_V": 0.0,
+    "i_viol_A": 4.556333878628038,
+    "feasible": false,
+    "dt_score": 4556334385668.014,
+    "dt_vviol": 0.0,
+    "dt_cviol": 4.5563338786631675
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.7903632868712,
+    "energy_kwh": 12090.968718884908,
+    "avg_absq_kvar": 170.3920915330974,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503790.3632868733,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.93016779998965,
+    "energy_kwh": 12094.324027199751,
+    "avg_absq_kvar": 132.04942928604595,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503930.1677999839,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.313674021279,
+    "energy_kwh": 8863.528176510696,
+    "avg_absq_kvar": 96.30708148975489,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369313.67402127525,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.7275733743584,
+    "energy_kwh": 12137.461760984601,
+    "avg_absq_kvar": 156.90677474085996,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505727.57337435824,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 502.9273736592836,
+    "energy_kwh": 12070.256967822806,
+    "avg_absq_kvar": 104.24947445711256,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 502927.3736592847,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.34641415808636,
+    "energy_kwh": 12080.313939794072,
+    "avg_absq_kvar": 66.1736873743482,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503346.4141580893,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.3246998202996,
+    "energy_kwh": 8887.79279568719,
+    "avg_absq_kvar": 130.23859323769776,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370324.6998203055,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.6573575229769,
+    "energy_kwh": 12159.776580551446,
+    "avg_absq_kvar": 190.91304729624733,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506657.3575229806,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.63018037123214,
+    "energy_kwh": 12087.124328909573,
+    "avg_absq_kvar": 138.0503690196228,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503630.18037122866,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.88900552830705,
+    "energy_kwh": 12093.33613267937,
+    "avg_absq_kvar": 99.83403356720505,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503889.00552830735,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.7864824103608,
+    "energy_kwh": 8874.87557784866,
+    "avg_absq_kvar": 120.14603389561951,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369786.48241036414,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.3985628052782,
+    "energy_kwh": 12153.565507326675,
+    "avg_absq_kvar": 181.0744923796942,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506398.562805282,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.43805049372344,
+    "energy_kwh": 12082.513211849362,
+    "avg_absq_kvar": 128.30220814556506,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503438.0504937224,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.75397232463183,
+    "energy_kwh": 12090.095335791164,
+    "avg_absq_kvar": 90.16428724939203,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503753.9723246325,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.97175263115724,
+    "energy_kwh": 8879.322063147774,
+    "avg_absq_kvar": 126.23014800492201,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369971.7526311626,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.5888156161814,
+    "energy_kwh": 12158.131574788355,
+    "avg_absq_kvar": 187.17537420755613,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506588.8156161851,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.5674482266851,
+    "energy_kwh": 12085.618757440443,
+    "avg_absq_kvar": 134.3518571034676,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503567.4482266884,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.839954792623,
+    "energy_kwh": 12092.158915022952,
+    "avg_absq_kvar": 96.17948652867501,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503839.9547926216,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.2898161150986,
+    "energy_kwh": 8862.955586762368,
+    "avg_absq_kvar": 109.81043942650463,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369289.81611509895,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.7681435166281,
+    "energy_kwh": 12138.435444399074,
+    "avg_absq_kvar": 170.6867318877759,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505768.14351662673,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.05130386324834,
+    "energy_kwh": 12073.23129271796,
+    "avg_absq_kvar": 118.10156067588619,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503051.3038632492,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.5325321029351,
+    "energy_kwh": 12084.780770470443,
+    "avg_absq_kvar": 80.08063343899894,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503532.53210293985,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.86836515237104,
+    "energy_kwh": 8876.840763656905,
+    "avg_absq_kvar": 122.75019230769033,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369868.36515237344,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.32603567454964,
+    "energy_kwh": 12151.82485618919,
+    "avg_absq_kvar": 183.513017497023,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506326.03567455243,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.4128334626684,
+    "energy_kwh": 12081.908003104043,
+    "avg_absq_kvar": 130.7584094470624,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503412.83346266666,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.75553976539527,
+    "energy_kwh": 12090.132954369486,
+    "avg_absq_kvar": 92.62151362019786,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503755.5397653931,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.6654033964751,
+    "energy_kwh": 8871.969681515402,
+    "avg_absq_kvar": 84.7300541928595,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369665.40339647356,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.1139170978659,
+    "energy_kwh": 12146.734010348782,
+    "avg_absq_kvar": 139.95907302169095,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506113.91709786124,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.24178409551575,
+    "energy_kwh": 12077.802818292377,
+    "avg_absq_kvar": 87.31350347287334,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503241.7840955209,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.6099693036484,
+    "energy_kwh": 12086.639263287563,
+    "avg_absq_kvar": 50.40334798187657,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503609.9693036491,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.701912502931,
+    "energy_kwh": 8872.845900070344,
+    "avg_absq_kvar": 110.30672213279425,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369701.9125029256,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.2075109009994,
+    "energy_kwh": 12148.980261623987,
+    "avg_absq_kvar": 171.07914763718878,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506207.51090100285,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.3066554489516,
+    "energy_kwh": 12079.359730774839,
+    "avg_absq_kvar": 118.36187979936709,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503306.65544894896,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.659645676731,
+    "energy_kwh": 12087.831496241544,
+    "avg_absq_kvar": 80.255544758651,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503659.6456767277,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  }
+ ],
+ "ANN-HHO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.3093073651768,
+    "energy_kwh": 8887.423376764244,
+    "avg_absq_kvar": 147.75185219594007,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370309.3073651762,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.86690247135533,
+    "energy_kwh": 12164.805659312527,
+    "avg_absq_kvar": 208.6764136378128,
+    "v_viol_V": 0.0,
+    "i_viol_A": 1.6830226771829757,
+    "feasible": false,
+    "dt_score": 1683023184040.4424,
+    "dt_vviol": 0.0,
+    "dt_cviol": 1.6830226771735397
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.7241370565541,
+    "energy_kwh": 12089.379289357299,
+    "avg_absq_kvar": 155.70329621706324,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503724.1370565568,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.91181704356427,
+    "energy_kwh": 12093.883609045542,
+    "avg_absq_kvar": 117.4204564495695,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503911.81704356143,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 373.08828302847866,
+    "energy_kwh": 8954.118792683488,
+    "avg_absq_kvar": 61.14994575896003,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 373088.28302847914,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 509.1560899645702,
+    "energy_kwh": 12219.746159149685,
+    "avg_absq_kvar": 76.02617043495387,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 509156.08996457205,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 506.51637457681915,
+    "energy_kwh": 12156.39298984366,
+    "avg_absq_kvar": 50.32674446833224,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506516.3745768175,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 507.011542426209,
+    "energy_kwh": 12168.277018229017,
+    "avg_absq_kvar": 44.9998828660744,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 507011.54242620594,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 368.2552657635549,
+    "energy_kwh": 8838.126378325316,
+    "avg_absq_kvar": 216.7775227251042,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 368255.2657635529,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 504.7264188065155,
+    "energy_kwh": 12113.434051356371,
+    "avg_absq_kvar": 278.0317561786301,
+    "v_viol_V": 0.0,
+    "i_viol_A": 5.9570312660994205,
+    "feasible": false,
+    "dt_score": 7676442732827.415,
+    "dt_vviol": 0.0,
+    "dt_cviol": 7.676442228100996
+   },
+   "Scenario-3": {
+    "avg_p_kw": 502.09298693030024,
+    "energy_kwh": 12050.231686327206,
+    "avg_absq_kvar": 225.14302765301719,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 502092.9869303005,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 502.6510769346075,
+    "energy_kwh": 12063.62584643058,
+    "avg_absq_kvar": 186.88359043887874,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 502651.0769346091,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.2007502957061,
+    "energy_kwh": 8884.818007096947,
+    "avg_absq_kvar": 144.06054828338307,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370200.7502957065,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.77087346137205,
+    "energy_kwh": 12162.50096307293,
+    "avg_absq_kvar": 205.00764058712414,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506770.8734613671,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.66458082966045,
+    "energy_kwh": 12087.949939911852,
+    "avg_absq_kvar": 152.06718308349272,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503664.5808296594,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.8772559180998,
+    "energy_kwh": 12093.054142034396,
+    "avg_absq_kvar": 113.8083033227276,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503877.25591810304,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.0834355504538,
+    "energy_kwh": 8882.002453210893,
+    "avg_absq_kvar": 163.1601512654445,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370083.43555045634,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.66861998955625,
+    "energy_kwh": 12160.04687974935,
+    "avg_absq_kvar": 224.16702789804344,
+    "v_viol_V": 0.0,
+    "i_viol_A": 4.684466332097713,
+    "feasible": false,
+    "dt_score": 4684466838775.314,
+    "dt_vviol": 0.0,
+    "dt_cviol": 4.684466332106695
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.5002506813848,
+    "energy_kwh": 12084.006016353234,
+    "avg_absq_kvar": 171.1345464179477,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503500.25068138965,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.67452565061086,
+    "energy_kwh": 12088.18861561466,
+    "avg_absq_kvar": 132.80643641224827,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503674.5256506137,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.3720441931926,
+    "energy_kwh": 8864.929060636623,
+    "avg_absq_kvar": 66.91609141394092,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369372.0441931919,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.51265615152596,
+    "energy_kwh": 12132.303747636624,
+    "avg_absq_kvar": 89.15269075756116,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 505512.6561515208,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.16314177611997,
+    "energy_kwh": 12075.915402626879,
+    "avg_absq_kvar": 54.99131093048748,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503163.1417761177,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.8845091266907,
+    "energy_kwh": 12093.228219040579,
+    "avg_absq_kvar": 38.87096152153368,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503884.5091266842,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.4388340899797,
+    "energy_kwh": 8866.532018159513,
+    "avg_absq_kvar": 160.72428059159674,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369438.8340899779,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.23800863771567,
+    "energy_kwh": 12149.712207305176,
+    "avg_absq_kvar": 221.92151883256219,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 506238.0086377138,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.10605160781444,
+    "energy_kwh": 12074.545238587547,
+    "avg_absq_kvar": 168.92689941654177,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503106.0516078183,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.31615891421654,
+    "energy_kwh": 12079.587813941198,
+    "avg_absq_kvar": 130.62859035583904,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503316.1589142144,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.08457147093145,
+    "energy_kwh": 8882.029715302355,
+    "avg_absq_kvar": 166.29639100682752,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 370084.57147092937,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.83018196783655,
+    "energy_kwh": 12163.924367228077,
+    "avg_absq_kvar": 227.47288004783906,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.5156399499900317,
+    "feasible": false,
+    "dt_score": 515640456812.0282,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.5156399499818463
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.6174573783597,
+    "energy_kwh": 12086.818977080631,
+    "avg_absq_kvar": 174.41367524122154,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503617.457378363,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.76675095181025,
+    "energy_kwh": 12090.402022843447,
+    "avg_absq_kvar": 136.0782893063268,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503766.7509518056,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.58321407484215,
+    "energy_kwh": 8869.997137796212,
+    "avg_absq_kvar": 215.60593304344965,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 369583.2140748394,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.2856750710155,
+    "energy_kwh": 12150.856201704371,
+    "avg_absq_kvar": 277.05303704210525,
+    "v_viol_V": 0.0,
+    "i_viol_A": 19.06657017052521,
+    "feasible": false,
+    "dt_score": 28667507931016.062,
+    "dt_vviol": 0.0,
+    "dt_cviol": 28.66750742473039
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.18877329963027,
+    "energy_kwh": 12076.530559191126,
+    "avg_absq_kvar": 223.89844876588265,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503188.77329962637,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.4202006039264,
+    "energy_kwh": 12082.084814494234,
+    "avg_absq_kvar": 185.47998132681275,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 503420.2006039281,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.3435176898775,
+    "energy_kwh": 8912.24442455706,
+    "avg_absq_kvar": 146.4284320291855,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 371343.5176898772,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.17006055022574,
+    "energy_kwh": 12196.081453205417,
+    "avg_absq_kvar": 207.58163703241513,
+    "v_viol_V": 0.0,
+    "i_viol_A": 1.0895985325871607,
+    "feasible": false,
+    "dt_score": 1089599040741.305,
+    "dt_vviol": 0.0,
+    "dt_cviol": 1.0895985325712445
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.73387127542543,
+    "energy_kwh": 12113.61291061021,
+    "avg_absq_kvar": 154.43718532779576,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504733.8712754206,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.7196883089969,
+    "energy_kwh": 12113.272519415927,
+    "avg_absq_kvar": 116.0548425937358,
+    "v_viol_V": 0.0,
+    "i_viol_A": 0.0,
+    "feasible": true,
+    "dt_score": 504719.6883090053,
+    "dt_vviol": 0.0,
+    "dt_cviol": 0.0
+   }
+  }
+ ]
+}

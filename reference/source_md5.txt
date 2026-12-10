@@ -1,0 +1,3 @@
+4287eed8774179f7cbbb252468aea8c5 *trials_pop2_iter20.json
+b5dc92cb54483b3300c0bf156c24cc91 *optimized_params_HHO_phase_current.json
+9bd647760dca30f56b307ab299bcc550 *optimized_params_PSO_phase_current.json

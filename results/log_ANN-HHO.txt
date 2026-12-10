@@ -1,0 +1,8 @@
+ANN-HHO trial 3: P=502.65 kW  Vv=0  Iv=0  conv=9  evals=122  t=166.5s
+ANN-HHO trial 4: P=503.88 kW  Vv=0  Iv=0  conv=5  evals=104  t=141.2s
+ANN-HHO trial 5: P=503.67 kW  Vv=0  Iv=0  conv=1  evals=116  t=158.1s
+ANN-HHO trial 6: P=503.88 kW  Vv=0  Iv=0  conv=4  evals=110  t=150.6s
+ANN-HHO trial 7: P=503.32 kW  Vv=0  Iv=0  conv=5  evals=119  t=163.0s
+ANN-HHO trial 8: P=503.77 kW  Vv=0  Iv=0  conv=1  evals=116  t=159.7s
+ANN-HHO trial 9: P=503.42 kW  Vv=0  Iv=0  conv=2  evals=122  t=166.4s
+ANN-HHO trial 10: P=504.72 kW  Vv=0  Iv=0  conv=15  evals=116  t=157.5s

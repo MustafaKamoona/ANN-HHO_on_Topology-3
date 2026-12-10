@@ -1,0 +1,38 @@
+ANN-HHO trial 1: P=503.91 kW  Vv=0  Iv=0  conv=5  evals=110  t=181.6s
+Traceback (most recent call last):
+  File "E:\PhD\PhD Thesis\FormatoETSILatex17.1\ANN-HHO on Topology-3\ann_hho_topo3.py", line 612, in <module>
+    for k in range(len(done) + 1, n + 1):
+  File "E:\PhD\PhD Thesis\FormatoETSILatex17.1\ANN-HHO on Topology-3\ann_hho_topo3.py", line 547, in run_trial
+    gc.collect()
+  File "E:\PhD\PhD Thesis\FormatoETSILatex17.1\ANN-HHO on Topology-3\ann_hho_topo3.py", line 86, in make_fresh_model
+    load.case = case
+  File "E:\PhD\PhD Thesis\FormatoETSILatex17.1\ANN-HHO on Topology-3\model\cigre_eu_lv_acdc_tools.py", line 102, in read
+    self.df_loads_ac = pd.read_excel(self.excel_file, 
+  File "C:\Users\asus\anaconda3\lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+  File "C:\Users\asus\anaconda3\lib\site-packages\pandas\io\excel\_base.py", line 1567, in __init__
+    self._reader = self._engines[engine](
+  File "C:\Users\asus\anaconda3\lib\site-packages\pandas\io\excel\_openpyxl.py", line 553, in __init__
+    super().__init__(
+  File "C:\Users\asus\anaconda3\lib\site-packages\pandas\io\excel\_base.py", line 573, in __init__
+    self.book = self.load_workbook(self.handles.handle, engine_kwargs)
+  File "C:\Users\asus\anaconda3\lib\site-packages\pandas\io\excel\_openpyxl.py", line 572, in load_workbook
+    return load_workbook(
+  File "C:\Users\asus\anaconda3\lib\site-packages\openpyxl\reader\excel.py", line 348, in load_workbook
+    reader.read()
+  File "C:\Users\asus\anaconda3\lib\site-packages\openpyxl\reader\excel.py", line 289, in read
+    self.read_manifest()
+  File "C:\Users\asus\anaconda3\lib\site-packages\openpyxl\reader\excel.py", line 136, in read_manifest
+    self.package = Manifest.from_tree(root)
+  File "C:\Users\asus\anaconda3\lib\site-packages\openpyxl\descriptors\serialisable.py", line 52, in from_tree
+    attrib = dict(node.attrib)
+AttributeError: 'NoneType' object has no attribute 'attrib'
+ANN-HHO trial 2: P=507.01 kW  Vv=0  Iv=0  conv=1  evals=101  t=163.6s
+ANN-HHO trial 3: P=984.02 kW  Vv=0  Iv=43.2  conv=20  evals=128  t=143.4s
+ANN-HHO trial 4: P=986.55 kW  Vv=0  Iv=121  conv=20  evals=98  t=110.5s
+ANN-HHO trial 5: P=985.34 kW  Vv=0  Iv=49.1  conv=20  evals=116  t=122.1s
+ANN-HHO trial 6: P=982.22 kW  Vv=0  Iv=142  conv=20  evals=110  t=116.3s
+ANN-HHO trial 7: P=980.99 kW  Vv=0  Iv=122  conv=20  evals=119  t=125.4s
+ANN-HHO trial 8: P=981.85 kW  Vv=0  Iv=119  conv=20  evals=122  t=127.3s
+ANN-HHO trial 9: P=980.77 kW  Vv=0  Iv=192  conv=20  evals=116  t=125.2s
+ANN-HHO trial 10: P=998.42 kW  Vv=0  Iv=690  conv=20  evals=116  t=117.6s

@@ -1,0 +1,1558 @@
+{
+ "Base": {
+  "Scenario-1": {
+   "avg_p_kw": 374.6682637069189,
+   "v_min_pu": 0.9939254400913211,
+   "v_max_pu": 1.0380692389565371,
+   "v_mean_absdev_pu": 0.01996474070721173,
+   "loading_pct": {
+    "Residential": 84.10066029667705,
+    "Industrial": 105.5563186447179,
+    "Commercial": 89.83755250738821
+   },
+   "max_loading_pct": 105.5563186447179
+  },
+  "Scenario-2": {
+   "avg_p_kw": 509.6596356598412,
+   "v_min_pu": 0.9759525208324591,
+   "v_max_pu": 1.034190974169017,
+   "v_mean_absdev_pu": 0.015720381296746806,
+   "loading_pct": {
+    "Residential": 107.67585643627524,
+    "Industrial": 81.17165963742855,
+    "Commercial": 112.08878953794283
+   },
+   "max_loading_pct": 112.08878953794283
+  },
+  "Scenario-3": {
+   "avg_p_kw": 506.6665481669367,
+   "v_min_pu": 0.9930537929702737,
+   "v_max_pu": 1.0361372619690057,
+   "v_mean_absdev_pu": 0.018445094092883755,
+   "loading_pct": {
+    "Residential": 100.84314040087956,
+    "Industrial": 77.5242901818059,
+    "Commercial": 109.73657623708473
+   },
+   "max_loading_pct": 109.73657623708473
+  },
+  "Scenario-4": {
+   "avg_p_kw": 506.9134788767553,
+   "v_min_pu": 0.9794375237324446,
+   "v_max_pu": 1.0401454335676208,
+   "v_mean_absdev_pu": 0.02354391957887099,
+   "loading_pct": {
+    "Residential": 104.1916947637401,
+    "Industrial": 76.07272144015705,
+    "Commercial": 115.27927263986466
+   },
+   "max_loading_pct": 115.27927263986466
+  }
+ },
+ "PSO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.82720214933136,
+    "v_min_pu": 0.9788889955187858,
+    "v_max_pu": 1.0440541258862728,
+    "v_mean_absdev_pu": 0.014866836329909924,
+    "loading_pct": {
+     "Residential": 77.32012685732367,
+     "Industrial": 54.95614017481163,
+     "Commercial": 67.45755124382504
+    },
+    "max_loading_pct": 77.32012685732367
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.2242232126621,
+    "v_min_pu": 0.9614325670032707,
+    "v_max_pu": 1.042807879421593,
+    "v_mean_absdev_pu": 0.014903545224240445,
+    "loading_pct": {
+     "Residential": 101.05643425453223,
+     "Industrial": 79.55432901224012,
+     "Commercial": 87.81279003714116
+    },
+    "max_loading_pct": 101.05643425453223
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.2843516181821,
+    "v_min_pu": 0.9751421751372723,
+    "v_max_pu": 1.0433949849988011,
+    "v_mean_absdev_pu": 0.013927318549659897,
+    "loading_pct": {
+     "Residential": 94.06172489528977,
+     "Industrial": 75.42945178227077,
+     "Commercial": 87.5576645216593
+    },
+    "max_loading_pct": 94.06172489528977
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.60065416794225,
+    "v_min_pu": 0.9613082104643944,
+    "v_max_pu": 1.0444816292236137,
+    "v_mean_absdev_pu": 0.01764024133351782,
+    "loading_pct": {
+     "Residential": 96.57801332290728,
+     "Industrial": 81.79050386718423,
+     "Commercial": 96.17984586208802
+    },
+    "max_loading_pct": 96.57801332290728
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 373.24484612770766,
+    "v_min_pu": 0.9759915813371824,
+    "v_max_pu": 1.0412384918250288,
+    "v_mean_absdev_pu": 0.01479060514886205,
+    "loading_pct": {
+     "Residential": 77.0235707404949,
+     "Industrial": 53.29910796881205,
+     "Commercial": 80.76264432056199
+    },
+    "max_loading_pct": 80.76264432056199
+   },
+   "Scenario-2": {
+    "avg_p_kw": 509.8909876544175,
+    "v_min_pu": 0.959296119738674,
+    "v_max_pu": 1.036463034625646,
+    "v_mean_absdev_pu": 0.014916691944122044,
+    "loading_pct": {
+     "Residential": 100.04066034377604,
+     "Industrial": 85.8491631503342,
+     "Commercial": 103.82158889878164
+    },
+    "max_loading_pct": 103.82158889878164
+   },
+   "Scenario-3": {
+    "avg_p_kw": 506.5304082612407,
+    "v_min_pu": 0.971245792628219,
+    "v_max_pu": 1.0375434413795566,
+    "v_mean_absdev_pu": 0.01406530481786181,
+    "loading_pct": {
+     "Residential": 94.02966687445434,
+     "Industrial": 90.56518249130073,
+     "Commercial": 97.86135933558884
+    },
+    "max_loading_pct": 97.86135933558884
+   },
+   "Scenario-4": {
+    "avg_p_kw": 506.56507292939614,
+    "v_min_pu": 0.9581421823860656,
+    "v_max_pu": 1.0407820643995809,
+    "v_mean_absdev_pu": 0.01679479315633134,
+    "loading_pct": {
+     "Residential": 95.30522128623389,
+     "Industrial": 99.04991722935752,
+     "Commercial": 99.91478362308249
+    },
+    "max_loading_pct": 99.91478362308249
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.1898232257946,
+    "v_min_pu": 0.9717369938985765,
+    "v_max_pu": 1.031689584838638,
+    "v_mean_absdev_pu": 0.012765371782189294,
+    "loading_pct": {
+     "Residential": 79.43178981096509,
+     "Industrial": 52.70315957414638,
+     "Commercial": 76.5957504030446
+    },
+    "max_loading_pct": 79.43178981096509
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.00489218983796,
+    "v_min_pu": 0.9533431874871026,
+    "v_max_pu": 1.0302862516808302,
+    "v_mean_absdev_pu": 0.014097833914471603,
+    "loading_pct": {
+     "Residential": 103.31375691543425,
+     "Industrial": 83.82894373591287,
+     "Commercial": 99.5366107294344
+    },
+    "max_loading_pct": 103.31375691543425
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.83224526208795,
+    "v_min_pu": 0.9707978963925967,
+    "v_max_pu": 1.0308894597082343,
+    "v_mean_absdev_pu": 0.011661346891669503,
+    "loading_pct": {
+     "Residential": 95.77987091141786,
+     "Industrial": 85.87851287038885,
+     "Commercial": 95.9000527175103
+    },
+    "max_loading_pct": 95.9000527175103
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.01032470585426,
+    "v_min_pu": 0.9570270787500067,
+    "v_max_pu": 1.0321139317623764,
+    "v_mean_absdev_pu": 0.01379241992282084,
+    "loading_pct": {
+     "Residential": 98.70789211976783,
+     "Industrial": 93.35113109379893,
+     "Commercial": 99.28615309494803
+    },
+    "max_loading_pct": 99.28615309494803
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 375.00951981402034,
+    "v_min_pu": 0.9900600470085534,
+    "v_max_pu": 1.0429792526995123,
+    "v_mean_absdev_pu": 0.01794437409664827,
+    "loading_pct": {
+     "Residential": 86.10780069918896,
+     "Industrial": 96.37862036220496,
+     "Commercial": 71.33599355755709
+    },
+    "max_loading_pct": 96.37862036220496
+   },
+   "Scenario-2": {
+    "avg_p_kw": 510.05223324261715,
+    "v_min_pu": 0.972045999753679,
+    "v_max_pu": 1.0417389011460851,
+    "v_mean_absdev_pu": 0.01590518370338824,
+    "loading_pct": {
+     "Residential": 109.27379149260904,
+     "Industrial": 71.86955846341314,
+     "Commercial": 91.71117586679665
+    },
+    "max_loading_pct": 109.27379149260904
+   },
+   "Scenario-3": {
+    "avg_p_kw": 507.27936774332375,
+    "v_min_pu": 0.987233627711001,
+    "v_max_pu": 1.0423252883683072,
+    "v_mean_absdev_pu": 0.016715397409149502,
+    "loading_pct": {
+     "Residential": 103.00384159854474,
+     "Industrial": 68.45119568491475,
+     "Commercial": 91.3690815607599
+    },
+    "max_loading_pct": 103.00384159854474
+   },
+   "Scenario-4": {
+    "avg_p_kw": 507.64670453871616,
+    "v_min_pu": 0.9744292689972066,
+    "v_max_pu": 1.0434672274211312,
+    "v_mean_absdev_pu": 0.022021147120582712,
+    "loading_pct": {
+     "Residential": 105.17938459589043,
+     "Industrial": 66.74367474469133,
+     "Commercial": 99.82860142168694
+    },
+    "max_loading_pct": 105.17938459589043
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.98419269786797,
+    "v_min_pu": 0.979108640230158,
+    "v_max_pu": 1.035294701512552,
+    "v_mean_absdev_pu": 0.013583717574607579,
+    "loading_pct": {
+     "Residential": 80.11351551296457,
+     "Industrial": 59.02176579844548,
+     "Commercial": 67.21707166814177
+    },
+    "max_loading_pct": 80.11351551296457
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.878393262529,
+    "v_min_pu": 0.9616184531922787,
+    "v_max_pu": 1.0340411527863564,
+    "v_mean_absdev_pu": 0.014011293209026979,
+    "loading_pct": {
+     "Residential": 103.92851060493653,
+     "Industrial": 89.83075002874405,
+     "Commercial": 90.04367276104198
+    },
+    "max_loading_pct": 103.92851060493653
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.4218853205618,
+    "v_min_pu": 0.9753466870700285,
+    "v_max_pu": 1.0346466016434448,
+    "v_mean_absdev_pu": 0.01276465294620406,
+    "loading_pct": {
+     "Residential": 96.8369986344254,
+     "Industrial": 86.31914988000582,
+     "Commercial": 86.73367655318638
+    },
+    "max_loading_pct": 96.8369986344254
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.4036726623897,
+    "v_min_pu": 0.9615132890365846,
+    "v_max_pu": 1.0362106368386172,
+    "v_mean_absdev_pu": 0.015891927707928757,
+    "loading_pct": {
+     "Residential": 99.30179131169446,
+     "Industrial": 92.33136044138566,
+     "Commercial": 91.07516484321967
+    },
+    "max_loading_pct": 99.30179131169446
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.6328848200818,
+    "v_min_pu": 0.9794054500158328,
+    "v_max_pu": 1.0418758697041561,
+    "v_mean_absdev_pu": 0.015437205972280103,
+    "loading_pct": {
+     "Residential": 61.745694927075625,
+     "Industrial": 60.81301920218832,
+     "Commercial": 77.88927480911961
+    },
+    "max_loading_pct": 77.88927480911961
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.4516952056314,
+    "v_min_pu": 0.9619085134591622,
+    "v_max_pu": 1.0406182386449434,
+    "v_mean_absdev_pu": 0.015363515121817958,
+    "loading_pct": {
+     "Residential": 85.22729589601992,
+     "Industrial": 92.03579007398028,
+     "Commercial": 98.40265909724378
+    },
+    "max_loading_pct": 98.40265909724378
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.61328779621306,
+    "v_min_pu": 0.9756148580000077,
+    "v_max_pu": 1.0412060937772847,
+    "v_mean_absdev_pu": 0.014569011899897276,
+    "loading_pct": {
+     "Residential": 78.70456057263334,
+     "Industrial": 95.58223879874228,
+     "Commercial": 98.03594890652629
+    },
+    "max_loading_pct": 98.03594890652629
+   },
+   "Scenario-4": {
+    "avg_p_kw": 506.00555682668397,
+    "v_min_pu": 0.9617606770015675,
+    "v_max_pu": 1.0424689149729724,
+    "v_mean_absdev_pu": 0.0184743730242603,
+    "loading_pct": {
+     "Residential": 80.48201798679474,
+     "Industrial": 103.31995369959586,
+     "Commercial": 106.3879561919615
+    },
+    "max_loading_pct": 106.3879561919615
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 372.21330354022996,
+    "v_min_pu": 0.9741183137790346,
+    "v_max_pu": 1.038655073863877,
+    "v_mean_absdev_pu": 0.014420232906212693,
+    "loading_pct": {
+     "Residential": 78.8781167716471,
+     "Industrial": 67.52049674319476,
+     "Commercial": 74.44137012160277
+    },
+    "max_loading_pct": 78.8781167716471
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.7933279958385,
+    "v_min_pu": 0.9557821210820036,
+    "v_max_pu": 1.03423951956302,
+    "v_mean_absdev_pu": 0.014689390794912187,
+    "loading_pct": {
+     "Residential": 102.30995994959238,
+     "Industrial": 66.26721829526656,
+     "Commercial": 96.87323304625343
+    },
+    "max_loading_pct": 102.30995994959238
+   },
+   "Scenario-3": {
+    "avg_p_kw": 505.23062612513667,
+    "v_min_pu": 0.9731958380493506,
+    "v_max_pu": 1.0349428233358182,
+    "v_mean_absdev_pu": 0.013229476915770725,
+    "loading_pct": {
+     "Residential": 95.8274044738903,
+     "Industrial": 60.48675572395638,
+     "Commercial": 94.29141994513036
+    },
+    "max_loading_pct": 95.8274044738903
+   },
+   "Scenario-4": {
+    "avg_p_kw": 505.11855313648425,
+    "v_min_pu": 0.9595043532428942,
+    "v_max_pu": 1.0382498265604134,
+    "v_mean_absdev_pu": 0.016738184157494205,
+    "loading_pct": {
+     "Residential": 97.22638934642578,
+     "Industrial": 67.01745375285425,
+     "Commercial": 99.70030573271329
+    },
+    "max_loading_pct": 99.70030573271329
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.9258653741434,
+    "v_min_pu": 0.9777384107887681,
+    "v_max_pu": 1.0389597063513,
+    "v_mean_absdev_pu": 0.014142595184562705,
+    "loading_pct": {
+     "Residential": 77.29160434797065,
+     "Industrial": 47.94928067731898,
+     "Commercial": 77.2063618325731
+    },
+    "max_loading_pct": 77.29160434797065
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.6692423817205,
+    "v_min_pu": 0.9594422743015205,
+    "v_max_pu": 1.0341933435948019,
+    "v_mean_absdev_pu": 0.014329879845280991,
+    "loading_pct": {
+     "Residential": 100.72417890369042,
+     "Industrial": 73.85325354019749,
+     "Commercial": 100.38175926409511
+    },
+    "max_loading_pct": 100.72417890369042
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.3910403839047,
+    "v_min_pu": 0.9735287561623943,
+    "v_max_pu": 1.0352516998335777,
+    "v_mean_absdev_pu": 0.01317199347035364,
+    "loading_pct": {
+     "Residential": 94.28143071646538,
+     "Industrial": 78.36120728410066,
+     "Commercial": 95.8083185771222
+    },
+    "max_loading_pct": 95.8083185771222
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.49369507925064,
+    "v_min_pu": 0.9605015027743751,
+    "v_max_pu": 1.0385477971782207,
+    "v_mean_absdev_pu": 0.01573220765636541,
+    "loading_pct": {
+     "Residential": 95.69383700485757,
+     "Industrial": 86.82312168174087,
+     "Commercial": 97.81538465903871
+    },
+    "max_loading_pct": 97.81538465903871
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.2818777387344,
+    "v_min_pu": 0.9741832546024947,
+    "v_max_pu": 1.0392833508113284,
+    "v_mean_absdev_pu": 0.013341445590602782,
+    "loading_pct": {
+     "Residential": 80.54541262745691,
+     "Industrial": 49.18610923290203,
+     "Commercial": 70.69418541729723
+    },
+    "max_loading_pct": 80.54541262745691
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.75654395321226,
+    "v_min_pu": 0.955856010207043,
+    "v_max_pu": 1.0380275589394659,
+    "v_mean_absdev_pu": 0.014050391977210154,
+    "loading_pct": {
+     "Residential": 104.37971605986338,
+     "Industrial": 73.03340805450713,
+     "Commercial": 92.41399161424016
+    },
+    "max_loading_pct": 104.37971605986338
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.68107295585395,
+    "v_min_pu": 0.9732554243290017,
+    "v_max_pu": 1.0386249735153519,
+    "v_mean_absdev_pu": 0.012221565783727361,
+    "loading_pct": {
+     "Residential": 96.78909885947752,
+     "Industrial": 77.61436688947511,
+     "Commercial": 90.79684062960183
+    },
+    "max_loading_pct": 96.78909885947752
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.90481937051584,
+    "v_min_pu": 0.9595303551510324,
+    "v_max_pu": 1.0399921107879069,
+    "v_mean_absdev_pu": 0.015566232298341143,
+    "loading_pct": {
+     "Residential": 99.87287292407527,
+     "Industrial": 86.11149386384159,
+     "Commercial": 97.62937764077216
+    },
+    "max_loading_pct": 99.87287292407527
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.8816027549878,
+    "v_min_pu": 0.9820676889761993,
+    "v_max_pu": 1.0365881743835619,
+    "v_mean_absdev_pu": 0.014822621995077568,
+    "loading_pct": {
+     "Residential": 78.93166552681251,
+     "Industrial": 66.03451599886915,
+     "Commercial": 73.96644385553884
+    },
+    "max_loading_pct": 78.93166552681251
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.95607701211253,
+    "v_min_pu": 0.9638736515393804,
+    "v_max_pu": 1.0352771936111638,
+    "v_mean_absdev_pu": 0.014260891489885512,
+    "loading_pct": {
+     "Residential": 102.51963247774594,
+     "Industrial": 62.139365484898114,
+     "Commercial": 96.16552127353029
+    },
+    "max_loading_pct": 102.51963247774594
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.70123436643445,
+    "v_min_pu": 0.9811606062560401,
+    "v_max_pu": 1.035881575692507,
+    "v_mean_absdev_pu": 0.013777802414188982,
+    "loading_pct": {
+     "Residential": 95.78121740223298,
+     "Industrial": 60.45550254798515,
+     "Commercial": 93.90199748267437
+    },
+    "max_loading_pct": 95.78121740223298
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.7878088634738,
+    "v_min_pu": 0.9675332546971247,
+    "v_max_pu": 1.0377256222571893,
+    "v_mean_absdev_pu": 0.0184777147678894,
+    "loading_pct": {
+     "Residential": 98.12420616976584,
+     "Industrial": 68.24719875977027,
+     "Commercial": 99.84431742255829
+    },
+    "max_loading_pct": 99.84431742255829
+   }
+  }
+ ],
+ "HHO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.57206038842475,
+    "v_min_pu": 0.9835803900532907,
+    "v_max_pu": 1.0380268020926633,
+    "v_mean_absdev_pu": 0.014883659368660361,
+    "loading_pct": {
+     "Residential": 71.48954883712555,
+     "Industrial": 52.01655346129452,
+     "Commercial": 73.19787782017112
+    },
+    "max_loading_pct": 73.19787782017112
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.16434468419993,
+    "v_min_pu": 0.9661567838100944,
+    "v_max_pu": 1.034293194940243,
+    "v_mean_absdev_pu": 0.014679963391381485,
+    "loading_pct": {
+     "Residential": 95.08487112293767,
+     "Industrial": 83.1242676941872,
+     "Commercial": 95.67822179409457
+    },
+    "max_loading_pct": 95.67822179409457
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.30279070429617,
+    "v_min_pu": 0.9798066327386579,
+    "v_max_pu": 1.0348928501971184,
+    "v_mean_absdev_pu": 0.014054716695784435,
+    "loading_pct": {
+     "Residential": 88.39665084148619,
+     "Industrial": 86.41648459416764,
+     "Commercial": 93.06878935864813
+    },
+    "max_loading_pct": 93.06878935864813
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.68781128196076,
+    "v_min_pu": 0.9660029647185062,
+    "v_max_pu": 1.0376267698284611,
+    "v_mean_absdev_pu": 0.01747279167192703,
+    "loading_pct": {
+     "Residential": 90.59189910638176,
+     "Industrial": 94.37443129760645,
+     "Commercial": 98.30855630555624
+    },
+    "max_loading_pct": 98.30855630555624
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.4679240452273,
+    "v_min_pu": 0.981068831453187,
+    "v_max_pu": 1.0354115459916609,
+    "v_mean_absdev_pu": 0.013877682205697737,
+    "loading_pct": {
+     "Residential": 76.87945091243817,
+     "Industrial": 53.62831665089415,
+     "Commercial": 75.17637025692252
+    },
+    "max_loading_pct": 76.87945091243817
+   },
+   "Scenario-2": {
+    "avg_p_kw": 507.00484540471706,
+    "v_min_pu": 0.962844418979745,
+    "v_max_pu": 1.0330532778439887,
+    "v_mean_absdev_pu": 0.01396323051931715,
+    "loading_pct": {
+     "Residential": 100.62877407525066,
+     "Industrial": 75.79262054477879,
+     "Commercial": 97.80219750102594
+    },
+    "max_loading_pct": 100.62877407525066
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.7903632868712,
+    "v_min_pu": 0.9784370043660311,
+    "v_max_pu": 1.0336575959936385,
+    "v_mean_absdev_pu": 0.013004724456720644,
+    "loading_pct": {
+     "Residential": 93.64431429673107,
+     "Industrial": 74.43740075074695,
+     "Commercial": 94.92058314143331
+    },
+    "max_loading_pct": 94.92058314143331
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.93016779998965,
+    "v_min_pu": 0.9646071020057468,
+    "v_max_pu": 1.0352444163374157,
+    "v_mean_absdev_pu": 0.016291850839179885,
+    "loading_pct": {
+     "Residential": 96.07688303297618,
+     "Industrial": 81.54652063790824,
+     "Commercial": 99.76724350496168
+    },
+    "max_loading_pct": 99.76724350496168
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.313674021279,
+    "v_min_pu": 0.9845425463669915,
+    "v_max_pu": 1.0389251428753878,
+    "v_mean_absdev_pu": 0.016238365084807155,
+    "loading_pct": {
+     "Residential": 73.00638013764049,
+     "Industrial": 51.37994479948852,
+     "Commercial": 69.91454874937699
+    },
+    "max_loading_pct": 73.00638013764049
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.7275733743584,
+    "v_min_pu": 0.9671551440220084,
+    "v_max_pu": 1.0363413175250964,
+    "v_mean_absdev_pu": 0.015264413865859567,
+    "loading_pct": {
+     "Residential": 96.43361750328795,
+     "Industrial": 82.15127138307301,
+     "Commercial": 92.07108878143003
+    },
+    "max_loading_pct": 96.43361750328795
+   },
+   "Scenario-3": {
+    "avg_p_kw": 502.9273736592836,
+    "v_min_pu": 0.9807807055222688,
+    "v_max_pu": 1.0369372295559949,
+    "v_mean_absdev_pu": 0.015220328087736726,
+    "loading_pct": {
+     "Residential": 89.97383574259831,
+     "Industrial": 81.43421274707617,
+     "Commercial": 89.93444628101203
+    },
+    "max_loading_pct": 89.97383574259831
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.34641415808636,
+    "v_min_pu": 0.9670071076573102,
+    "v_max_pu": 1.0385025231006701,
+    "v_mean_absdev_pu": 0.020107009911516368,
+    "loading_pct": {
+     "Residential": 92.05788887585321,
+     "Industrial": 88.58463368838167,
+     "Commercial": 95.93511416671362
+    },
+    "max_loading_pct": 95.93511416671362
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.3246998202996,
+    "v_min_pu": 0.983694662824007,
+    "v_max_pu": 1.0371025764571227,
+    "v_mean_absdev_pu": 0.014580229133172815,
+    "loading_pct": {
+     "Residential": 76.29793239174421,
+     "Industrial": 55.31896522165171,
+     "Commercial": 74.1113196008696
+    },
+    "max_loading_pct": 76.29793239174421
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.6573575229769,
+    "v_min_pu": 0.9655203675135771,
+    "v_max_pu": 1.0336709532928303,
+    "v_mean_absdev_pu": 0.014328767783564815,
+    "loading_pct": {
+     "Residential": 99.89581733768695,
+     "Industrial": 72.02689614265127,
+     "Commercial": 96.63814101391128
+    },
+    "max_loading_pct": 99.89581733768695
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.63018037123214,
+    "v_min_pu": 0.9800149669197402,
+    "v_max_pu": 1.034272510185942,
+    "v_mean_absdev_pu": 0.013704409518302575,
+    "loading_pct": {
+     "Residential": 93.18187026585487,
+     "Industrial": 71.67135463619164,
+     "Commercial": 93.90763803680422
+    },
+    "max_loading_pct": 93.90763803680422
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.88900552830705,
+    "v_min_pu": 0.9662077481197417,
+    "v_max_pu": 1.0366958094416365,
+    "v_mean_absdev_pu": 0.01752681475621818,
+    "loading_pct": {
+     "Residential": 95.3851564676222,
+     "Industrial": 79.23385721092622,
+     "Commercial": 98.95932463708455
+    },
+    "max_loading_pct": 98.95932463708455
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.7864824103608,
+    "v_min_pu": 0.9825108099804196,
+    "v_max_pu": 1.0371004212758577,
+    "v_mean_absdev_pu": 0.014492910263395444,
+    "loading_pct": {
+     "Residential": 74.15688221170022,
+     "Industrial": 50.48106782757949,
+     "Commercial": 70.33670465358874
+    },
+    "max_loading_pct": 74.15688221170022
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.3985628052782,
+    "v_min_pu": 0.9643052938433186,
+    "v_max_pu": 1.0354630430003424,
+    "v_mean_absdev_pu": 0.014394240450072577,
+    "loading_pct": {
+     "Residential": 97.81038028550523,
+     "Industrial": 81.5161518081969,
+     "Commercial": 92.70376316214973
+    },
+    "max_loading_pct": 97.81038028550523
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.43805049372344,
+    "v_min_pu": 0.9789164330877699,
+    "v_max_pu": 1.0360620909952019,
+    "v_mean_absdev_pu": 0.013642689886308682,
+    "loading_pct": {
+     "Residential": 91.02810253105118,
+     "Industrial": 83.62377057586039,
+     "Commercial": 90.25668534241936
+    },
+    "max_loading_pct": 91.02810253105118
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.75397232463183,
+    "v_min_pu": 0.9650920806912476,
+    "v_max_pu": 1.0374585355721848,
+    "v_mean_absdev_pu": 0.01714677567319274,
+    "loading_pct": {
+     "Residential": 93.26264768141323,
+     "Industrial": 91.34032291780521,
+     "Commercial": 95.80075932108663
+    },
+    "max_loading_pct": 95.80075932108663
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.97175263115724,
+    "v_min_pu": 0.9821052245521686,
+    "v_max_pu": 1.0371838551866546,
+    "v_mean_absdev_pu": 0.014390343790442144,
+    "loading_pct": {
+     "Residential": 73.94031997435016,
+     "Industrial": 50.65577403999087,
+     "Commercial": 71.74592208063792
+    },
+    "max_loading_pct": 73.94031997435016
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.5888156161814,
+    "v_min_pu": 0.9642304506613442,
+    "v_max_pu": 1.034786067523583,
+    "v_mean_absdev_pu": 0.014332207757112164,
+    "loading_pct": {
+     "Residential": 97.59135139206117,
+     "Industrial": 81.6450640674832,
+     "Commercial": 94.1843980041768
+    },
+    "max_loading_pct": 97.59135139206117
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.5674482266851,
+    "v_min_pu": 0.9783425928563197,
+    "v_max_pu": 1.035385995077088,
+    "v_mean_absdev_pu": 0.013528227217618037,
+    "loading_pct": {
+     "Residential": 90.81210778323809,
+     "Industrial": 82.92073556171673,
+     "Commercial": 91.6253471764535
+    },
+    "max_loading_pct": 91.6253471764535
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.839954792623,
+    "v_min_pu": 0.9645165395114564,
+    "v_max_pu": 1.0368179405106925,
+    "v_mean_absdev_pu": 0.017106842607774987,
+    "loading_pct": {
+     "Residential": 93.0045364198451,
+     "Industrial": 90.43778023927173,
+     "Commercial": 96.9767610021366
+    },
+    "max_loading_pct": 96.9767610021366
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.2898161150986,
+    "v_min_pu": 0.9834817056706391,
+    "v_max_pu": 1.0376602648987803,
+    "v_mean_absdev_pu": 0.015479601884283059,
+    "loading_pct": {
+     "Residential": 71.53502163920035,
+     "Industrial": 54.91122016141892,
+     "Commercial": 70.24468784214802
+    },
+    "max_loading_pct": 71.53502163920035
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.7681435166281,
+    "v_min_pu": 0.9660769146184099,
+    "v_max_pu": 1.036408243344472,
+    "v_mean_absdev_pu": 0.014939428935830484,
+    "loading_pct": {
+     "Residential": 95.1477100903903,
+     "Industrial": 86.04862207940018,
+     "Commercial": 92.37940416827996
+    },
+    "max_loading_pct": 95.1477100903903
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.05130386324834,
+    "v_min_pu": 0.9797118358703963,
+    "v_max_pu": 1.0370027745676254,
+    "v_mean_absdev_pu": 0.014554451861616644,
+    "loading_pct": {
+     "Residential": 88.40390488124929,
+     "Industrial": 88.57278929472139,
+     "Commercial": 90.28646301464426
+    },
+    "max_loading_pct": 90.28646301464426
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.5325321029351,
+    "v_min_pu": 0.9659052488131438,
+    "v_max_pu": 1.0382798235031474,
+    "v_mean_absdev_pu": 0.019025592755407696,
+    "loading_pct": {
+     "Residential": 90.9322945080077,
+     "Industrial": 96.31824607650258,
+     "Commercial": 96.31103444707558
+    },
+    "max_loading_pct": 96.31824607650258
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.86836515237104,
+    "v_min_pu": 0.9826108662052796,
+    "v_max_pu": 1.0369030816004197,
+    "v_mean_absdev_pu": 0.01465481506810811,
+    "loading_pct": {
+     "Residential": 73.63397083053239,
+     "Industrial": 48.830662928378,
+     "Commercial": 73.51212500851797
+    },
+    "max_loading_pct": 73.63397083053239
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.32603567454964,
+    "v_min_pu": 0.965182795226663,
+    "v_max_pu": 1.0354968395566608,
+    "v_mean_absdev_pu": 0.014370483798967097,
+    "loading_pct": {
+     "Residential": 97.29595123509576,
+     "Industrial": 77.93836084544253,
+     "Commercial": 95.68336653844305
+    },
+    "max_loading_pct": 97.29595123509576
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.4128334626684,
+    "v_min_pu": 0.9788523638431067,
+    "v_max_pu": 1.0360943373084812,
+    "v_mean_absdev_pu": 0.013725826809428035,
+    "loading_pct": {
+     "Residential": 90.47583431603867,
+     "Industrial": 78.50454940990163,
+     "Commercial": 93.52506618618509
+    },
+    "max_loading_pct": 93.52506618618509
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.75553976539527,
+    "v_min_pu": 0.9650334832889518,
+    "v_max_pu": 1.037482662739844,
+    "v_mean_absdev_pu": 0.017777839421414632,
+    "loading_pct": {
+     "Residential": 92.76720654660187,
+     "Industrial": 86.02714695404894,
+     "Commercial": 99.43289831889204
+    },
+    "max_loading_pct": 99.43289831889204
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.6654033964751,
+    "v_min_pu": 0.9846651068860777,
+    "v_max_pu": 1.0398514256786753,
+    "v_mean_absdev_pu": 0.01563333255398607,
+    "loading_pct": {
+     "Residential": 74.82387931324152,
+     "Industrial": 48.59618838155169,
+     "Commercial": 66.57001994887419
+    },
+    "max_loading_pct": 74.82387931324152
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.1139170978659,
+    "v_min_pu": 0.9672727569620956,
+    "v_max_pu": 1.03860394429095,
+    "v_mean_absdev_pu": 0.01505925565529861,
+    "loading_pct": {
+     "Residential": 98.26775011910593,
+     "Industrial": 79.30441333967852,
+     "Commercial": 88.34966955059734
+    },
+    "max_loading_pct": 98.26775011910593
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.24178409551575,
+    "v_min_pu": 0.9809115991243498,
+    "v_max_pu": 1.0391978624368718,
+    "v_mean_absdev_pu": 0.014701359573917161,
+    "loading_pct": {
+     "Residential": 91.78209215632882,
+     "Industrial": 79.11436956873905,
+     "Commercial": 86.68838018995955
+    },
+    "max_loading_pct": 91.78209215632882
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.6099693036484,
+    "v_min_pu": 0.9671161005308159,
+    "v_max_pu": 1.040519701197199,
+    "v_mean_absdev_pu": 0.019180502912967932,
+    "loading_pct": {
+     "Residential": 93.85209475910699,
+     "Industrial": 86.45816566665474,
+     "Commercial": 93.46012297486969
+    },
+    "max_loading_pct": 93.85209475910699
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.701912502931,
+    "v_min_pu": 0.9829666073519889,
+    "v_max_pu": 1.0374632301404771,
+    "v_mean_absdev_pu": 0.01482420928164855,
+    "loading_pct": {
+     "Residential": 74.30838088351209,
+     "Industrial": 47.88398166769761,
+     "Commercial": 70.43989865700443
+    },
+    "max_loading_pct": 74.30838088351209
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.2075109009994,
+    "v_min_pu": 0.9655416993983523,
+    "v_max_pu": 1.0362098646059597,
+    "v_mean_absdev_pu": 0.014525819167114307,
+    "loading_pct": {
+     "Residential": 97.92182425070988,
+     "Industrial": 78.75975085130142,
+     "Commercial": 92.62247173891365
+    },
+    "max_loading_pct": 97.92182425070988
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.3066554489516,
+    "v_min_pu": 0.9792049132001156,
+    "v_max_pu": 1.036807346587815,
+    "v_mean_absdev_pu": 0.013928577017344342,
+    "loading_pct": {
+     "Residential": 91.19987721339766,
+     "Industrial": 80.13696762273351,
+     "Commercial": 90.4445588689633
+    },
+    "max_loading_pct": 91.19987721339766
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.659645676731,
+    "v_min_pu": 0.9653928266608137,
+    "v_max_pu": 1.0381934674492175,
+    "v_mean_absdev_pu": 0.017832084006030934,
+    "loading_pct": {
+     "Residential": 93.37861707882962,
+     "Industrial": 87.81690187040375,
+     "Commercial": 96.39360216953773
+    },
+    "max_loading_pct": 96.39360216953773
+   }
+  }
+ ],
+ "ANN-HHO": [
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.3093073651768,
+    "v_min_pu": 0.9814408734161219,
+    "v_max_pu": 1.035941313310499,
+    "v_mean_absdev_pu": 0.014069127535200088,
+    "loading_pct": {
+     "Residential": 76.51624938333384,
+     "Industrial": 50.960440082544956,
+     "Commercial": 72.56293836141859
+    },
+    "max_loading_pct": 76.51624938333384
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.86690247135533,
+    "v_min_pu": 0.9632228958291915,
+    "v_max_pu": 1.0342247062090741,
+    "v_mean_absdev_pu": 0.014099903692365452,
+    "loading_pct": {
+     "Residential": 100.23225712945126,
+     "Industrial": 77.95491681750576,
+     "Commercial": 95.07828960771315
+    },
+    "max_loading_pct": 100.23225712945126
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.7241370565541,
+    "v_min_pu": 0.9787418055096182,
+    "v_max_pu": 1.0348264796838185,
+    "v_mean_absdev_pu": 0.013201825574723464,
+    "loading_pct": {
+     "Residential": 93.32575006883076,
+     "Industrial": 77.14924998986693,
+     "Commercial": 92.38277082056545
+    },
+    "max_loading_pct": 93.32575006883076
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.91181704356427,
+    "v_min_pu": 0.9649161624747703,
+    "v_max_pu": 1.036310291651846,
+    "v_mean_absdev_pu": 0.016618758546342823,
+    "loading_pct": {
+     "Residential": 95.66287328554894,
+     "Industrial": 84.30945397172658,
+     "Commercial": 97.53272270516973
+    },
+    "max_loading_pct": 97.53272270516973
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 373.08828302847866,
+    "v_min_pu": 0.9825476629519174,
+    "v_max_pu": 1.0457592631878674,
+    "v_mean_absdev_pu": 0.01660327765209803,
+    "loading_pct": {
+     "Residential": 75.74943570195381,
+     "Industrial": 52.49100362981404,
+     "Commercial": 62.36004027709663
+    },
+    "max_loading_pct": 75.74943570195381
+   },
+   "Scenario-2": {
+    "avg_p_kw": 509.1560899645702,
+    "v_min_pu": 0.9661181438883799,
+    "v_max_pu": 1.0445197463848388,
+    "v_mean_absdev_pu": 0.01626712939742138,
+    "loading_pct": {
+     "Residential": 98.70014491483956,
+     "Industrial": 76.47182386616895,
+     "Commercial": 82.38179018085793
+    },
+    "max_loading_pct": 98.70014491483956
+   },
+   "Scenario-3": {
+    "avg_p_kw": 506.51637457681915,
+    "v_min_pu": 0.9777814864510413,
+    "v_max_pu": 1.045100674423816,
+    "v_mean_absdev_pu": 0.015846237041517327,
+    "loading_pct": {
+     "Residential": 92.72843785746286,
+     "Industrial": 75.56599794352292,
+     "Commercial": 82.40992260973454
+    },
+    "max_loading_pct": 92.72843785746286
+   },
+   "Scenario-4": {
+    "avg_p_kw": 507.011542426209,
+    "v_min_pu": 0.965023091932423,
+    "v_max_pu": 1.0458645592959364,
+    "v_mean_absdev_pu": 0.019630243269799025,
+    "loading_pct": {
+     "Residential": 94.22779803318888,
+     "Industrial": 82.94779373165333,
+     "Commercial": 91.37381622916286
+    },
+    "max_loading_pct": 94.22779803318888
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 368.2552657635549,
+    "v_min_pu": 0.9846701842957574,
+    "v_max_pu": 1.0332645755214178,
+    "v_mean_absdev_pu": 0.014457939587441876,
+    "loading_pct": {
+     "Residential": 77.02290481970725,
+     "Industrial": 51.712419365674634,
+     "Commercial": 77.3345479980265
+    },
+    "max_loading_pct": 77.3345479980265
+   },
+   "Scenario-2": {
+    "avg_p_kw": 504.7264188065155,
+    "v_min_pu": 0.9672612439877363,
+    "v_max_pu": 1.0287918190254817,
+    "v_mean_absdev_pu": 0.013801665550524131,
+    "loading_pct": {
+     "Residential": 100.82207031472173,
+     "Industrial": 82.85375421250812,
+     "Commercial": 100.39546452125418
+    },
+    "max_loading_pct": 100.82207031472173
+   },
+   "Scenario-3": {
+    "avg_p_kw": 502.09298693030024,
+    "v_min_pu": 0.9808920045321644,
+    "v_max_pu": 1.0295637927386614,
+    "v_mean_absdev_pu": 0.013543100738487064,
+    "loading_pct": {
+     "Residential": 93.58404601315321,
+     "Industrial": 87.11991956143818,
+     "Commercial": 96.31411430179885
+    },
+    "max_loading_pct": 96.31411430179885
+   },
+   "Scenario-4": {
+    "avg_p_kw": 502.6510769346075,
+    "v_min_pu": 0.9670911438293959,
+    "v_max_pu": 1.03338510211749,
+    "v_mean_absdev_pu": 0.017611266362014783,
+    "loading_pct": {
+     "Residential": 96.68619243476837,
+     "Industrial": 95.33310913282276,
+     "Commercial": 98.99806333756338
+    },
+    "max_loading_pct": 98.99806333756338
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.2007502957061,
+    "v_min_pu": 0.9819076364728805,
+    "v_max_pu": 1.0360558059021503,
+    "v_mean_absdev_pu": 0.014154019238090898,
+    "loading_pct": {
+     "Residential": 76.19954961142972,
+     "Industrial": 49.11187142637255,
+     "Commercial": 71.58009616550962
+    },
+    "max_loading_pct": 76.19954961142972
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.77087346137205,
+    "v_min_pu": 0.9636971340857993,
+    "v_max_pu": 1.0346371285188334,
+    "v_mean_absdev_pu": 0.014149021766245556,
+    "loading_pct": {
+     "Residential": 99.90871387308,
+     "Industrial": 79.62482253914324,
+     "Commercial": 94.05696143016871
+    },
+    "max_loading_pct": 99.90871387308
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.66458082966045,
+    "v_min_pu": 0.9788298160140763,
+    "v_max_pu": 1.0352379111538343,
+    "v_mean_absdev_pu": 0.013290220355677382,
+    "loading_pct": {
+     "Residential": 93.01566416287706,
+     "Industrial": 79.11431103252065,
+     "Commercial": 91.42575518262731
+    },
+    "max_loading_pct": 93.01566416287706
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.8772559180998,
+    "v_min_pu": 0.9650062910695489,
+    "v_max_pu": 1.036686629033665,
+    "v_mean_absdev_pu": 0.016821658856681944,
+    "loading_pct": {
+     "Residential": 95.35504434850381,
+     "Industrial": 86.28506681965598,
+     "Commercial": 96.6798429205469
+    },
+    "max_loading_pct": 96.6798429205469
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.0834355504538,
+    "v_min_pu": 0.9818831507704601,
+    "v_max_pu": 1.0354112842894394,
+    "v_mean_absdev_pu": 0.01398148163555722,
+    "loading_pct": {
+     "Residential": 76.89751347653907,
+     "Industrial": 50.03497294716899,
+     "Commercial": 73.47928289520885
+    },
+    "max_loading_pct": 76.89751347653907
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.66861998955625,
+    "v_min_pu": 0.9636676853906321,
+    "v_max_pu": 1.0330957268927428,
+    "v_mean_absdev_pu": 0.013986495310500878,
+    "loading_pct": {
+     "Residential": 100.64645635382949,
+     "Industrial": 78.50227471691157,
+     "Commercial": 96.17096333991483
+    },
+    "max_loading_pct": 100.64645635382949
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.5002506813848,
+    "v_min_pu": 0.9790355636648914,
+    "v_max_pu": 1.0336998400522162,
+    "v_mean_absdev_pu": 0.013128026761913986,
+    "loading_pct": {
+     "Residential": 93.66870540937356,
+     "Industrial": 77.98534707941644,
+     "Commercial": 93.16068983634858
+    },
+    "max_loading_pct": 93.66870540937356
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.67452565061086,
+    "v_min_pu": 0.9652097572498963,
+    "v_max_pu": 1.035262570516775,
+    "v_mean_absdev_pu": 0.016523542521683785,
+    "loading_pct": {
+     "Residential": 96.15169844514756,
+     "Industrial": 85.18453205145816,
+     "Commercial": 97.81958110211872
+    },
+    "max_loading_pct": 97.81958110211872
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.3720441931926,
+    "v_min_pu": 0.985710038424531,
+    "v_max_pu": 1.0422132804854394,
+    "v_mean_absdev_pu": 0.017035904261953116,
+    "loading_pct": {
+     "Residential": 71.03268101471471,
+     "Industrial": 49.71522753386733,
+     "Commercial": 70.53777228410418
+    },
+    "max_loading_pct": 71.03268101471471
+   },
+   "Scenario-2": {
+    "avg_p_kw": 505.51265615152596,
+    "v_min_pu": 0.968351921327404,
+    "v_max_pu": 1.0409656195287063,
+    "v_mean_absdev_pu": 0.015828751083321452,
+    "loading_pct": {
+     "Residential": 94.30170664436145,
+     "Industrial": 72.5773589229952,
+     "Commercial": 91.31424925964454
+    },
+    "max_loading_pct": 94.30170664436145
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.16314177611997,
+    "v_min_pu": 0.9819473950056018,
+    "v_max_pu": 1.041550354496453,
+    "v_mean_absdev_pu": 0.016026898578321798,
+    "loading_pct": {
+     "Residential": 88.02570645232348,
+     "Industrial": 75.64684399488326,
+     "Commercial": 90.72228213322167
+    },
+    "max_loading_pct": 90.72228213322167
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.8845091266907,
+    "v_min_pu": 0.9681709332334274,
+    "v_max_pu": 1.0425513439557714,
+    "v_mean_absdev_pu": 0.02058385764949777,
+    "loading_pct": {
+     "Residential": 89.9595070269658,
+     "Industrial": 84.07375350364478,
+     "Commercial": 98.77368702624399
+    },
+    "max_loading_pct": 98.77368702624399
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.4388340899797,
+    "v_min_pu": 0.9822664286572339,
+    "v_max_pu": 1.0357585429770837,
+    "v_mean_absdev_pu": 0.014116331941377864,
+    "loading_pct": {
+     "Residential": 74.77610919657674,
+     "Industrial": 54.61387957562359,
+     "Commercial": 72.29018390678347
+    },
+    "max_loading_pct": 74.77610919657674
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.23800863771567,
+    "v_min_pu": 0.9642156569384291,
+    "v_max_pu": 1.033314310405047,
+    "v_mean_absdev_pu": 0.014081869332769987,
+    "loading_pct": {
+     "Residential": 98.53605213325066,
+     "Industrial": 85.74823212552009,
+     "Commercial": 95.01254867157766
+    },
+    "max_loading_pct": 98.53605213325066
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.10605160781444,
+    "v_min_pu": 0.9784966827493928,
+    "v_max_pu": 1.0339183118676882,
+    "v_mean_absdev_pu": 0.013263100933695333,
+    "loading_pct": {
+     "Residential": 91.54788431967343,
+     "Industrial": 86.62348843571797,
+     "Commercial": 91.96715313208855
+    },
+    "max_loading_pct": 91.96715313208855
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.31615891421654,
+    "v_min_pu": 0.9646630147840574,
+    "v_max_pu": 1.0354850778287714,
+    "v_mean_absdev_pu": 0.016717048115490615,
+    "loading_pct": {
+     "Residential": 94.07286819552006,
+     "Industrial": 93.88749358457366,
+     "Commercial": 96.59738961568979
+    },
+    "max_loading_pct": 96.59738961568979
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 370.08457147093145,
+    "v_min_pu": 0.9808161468444309,
+    "v_max_pu": 1.0354249599299565,
+    "v_mean_absdev_pu": 0.013801629888591271,
+    "loading_pct": {
+     "Residential": 76.30181048295805,
+     "Industrial": 51.90455572246362,
+     "Commercial": 72.5783829288295
+    },
+    "max_loading_pct": 76.30181048295805
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.83018196783655,
+    "v_min_pu": 0.9625768096895038,
+    "v_max_pu": 1.0329901149498217,
+    "v_mean_absdev_pu": 0.013994922527190947,
+    "loading_pct": {
+     "Residential": 100.07115831309864,
+     "Industrial": 82.88552243140869,
+     "Commercial": 95.34028031058806
+    },
+    "max_loading_pct": 100.07115831309864
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.6174573783597,
+    "v_min_pu": 0.9777903462808151,
+    "v_max_pu": 1.0335949249602392,
+    "v_mean_absdev_pu": 0.012939628607045077,
+    "loading_pct": {
+     "Residential": 93.06826642845635,
+     "Industrial": 83.12307914811791,
+     "Commercial": 92.19809884444852
+    },
+    "max_loading_pct": 93.06826642845635
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.76675095181025,
+    "v_min_pu": 0.9639530654838159,
+    "v_max_pu": 1.0351508862284837,
+    "v_mean_absdev_pu": 0.016008875083055464,
+    "loading_pct": {
+     "Residential": 95.50296084861033,
+     "Industrial": 90.31176887383057,
+     "Commercial": 96.6664633181912
+    },
+    "max_loading_pct": 96.6664633181912
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 369.58321407484215,
+    "v_min_pu": 0.9819601253727271,
+    "v_max_pu": 1.0331287016144217,
+    "v_mean_absdev_pu": 0.01349906495099892,
+    "loading_pct": {
+     "Residential": 78.79768576751852,
+     "Industrial": 56.50088720847643,
+     "Commercial": 72.60702075688359
+    },
+    "max_loading_pct": 78.79768576751852
+   },
+   "Scenario-2": {
+    "avg_p_kw": 506.2856750710155,
+    "v_min_pu": 0.9637393974216847,
+    "v_max_pu": 1.030984824195003,
+    "v_mean_absdev_pu": 0.01350318618341854,
+    "loading_pct": {
+     "Residential": 102.63118668353248,
+     "Industrial": 87.6613360447767,
+     "Commercial": 95.59521553041904
+    },
+    "max_loading_pct": 102.63118668353248
+   },
+   "Scenario-3": {
+    "avg_p_kw": 503.18877329963027,
+    "v_min_pu": 0.9790391615101088,
+    "v_max_pu": 1.0315903225713485,
+    "v_mean_absdev_pu": 0.01263237572437432,
+    "loading_pct": {
+     "Residential": 95.37409231869766,
+     "Industrial": 88.04588565675236,
+     "Commercial": 91.78185391955154
+    },
+    "max_loading_pct": 95.37409231869766
+   },
+   "Scenario-4": {
+    "avg_p_kw": 503.4202006039264,
+    "v_min_pu": 0.9652059038752295,
+    "v_max_pu": 1.0330995470797157,
+    "v_mean_absdev_pu": 0.016424865117037103,
+    "loading_pct": {
+     "Residential": 98.2888341148477,
+     "Industrial": 95.12878672577457,
+     "Commercial": 95.05814969277269
+    },
+    "max_loading_pct": 98.2888341148477
+   }
+  },
+  {
+   "Scenario-1": {
+    "avg_p_kw": 371.3435176898775,
+    "v_min_pu": 0.9779808755853345,
+    "v_max_pu": 1.03716438145056,
+    "v_mean_absdev_pu": 0.013745642155128265,
+    "loading_pct": {
+     "Residential": 76.41515394024854,
+     "Industrial": 55.41695846343438,
+     "Commercial": 69.69742772290056
+    },
+    "max_loading_pct": 76.41515394024854
+   },
+   "Scenario-2": {
+    "avg_p_kw": 508.17006055022574,
+    "v_min_pu": 0.9596993415342635,
+    "v_max_pu": 1.03590915022174,
+    "v_mean_absdev_pu": 0.014283715421371234,
+    "loading_pct": {
+     "Residential": 100.15036459749702,
+     "Industrial": 85.97352706891547,
+     "Commercial": 92.01693527210514
+    },
+    "max_loading_pct": 100.15036459749702
+   },
+   "Scenario-3": {
+    "avg_p_kw": 504.73387127542543,
+    "v_min_pu": 0.9766729923388889,
+    "v_max_pu": 1.0365095665356685,
+    "v_mean_absdev_pu": 0.012852796156575953,
+    "loading_pct": {
+     "Residential": 93.22588783397123,
+     "Industrial": 82.50776750559025,
+     "Commercial": 89.63692448027535
+    },
+    "max_loading_pct": 93.22588783397123
+   },
+   "Scenario-4": {
+    "avg_p_kw": 504.7196883089969,
+    "v_min_pu": 0.9628173607028012,
+    "v_max_pu": 1.0379396440995117,
+    "v_mean_absdev_pu": 0.01602206299919985,
+    "loading_pct": {
+     "Residential": 95.42169020253179,
+     "Industrial": 88.64314847748741,
+     "Commercial": 95.3349884877872
+    },
+    "max_loading_pct": 95.42169020253179
+   }
+  }
+ ]
+}

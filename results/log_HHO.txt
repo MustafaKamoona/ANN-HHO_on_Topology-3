@@ -1,0 +1,10 @@
+HHO trial 1: P=503.69 kW  Vv=0  Iv=0  conv=3  evals=90  t=148.5s
+HHO trial 2: P=503.93 kW  Vv=0  Iv=0  conv=3  evals=81  t=129.5s
+HHO trial 3: P=503.35 kW  Vv=0  Iv=0  conv=3  evals=108  t=170.7s
+HHO trial 4: P=503.89 kW  Vv=0  Iv=0  conv=5  evals=78  t=121.0s
+HHO trial 5: P=503.75 kW  Vv=0  Iv=0  conv=2  evals=96  t=147.0s
+HHO trial 6: P=503.84 kW  Vv=0  Iv=0  conv=8  evals=90  t=131.5s
+HHO trial 7: P=503.53 kW  Vv=0  Iv=0  conv=1  evals=99  t=144.1s
+HHO trial 8: P=503.76 kW  Vv=0  Iv=0  conv=1  evals=99  t=144.4s
+HHO trial 9: P=503.61 kW  Vv=0  Iv=0  conv=3  evals=96  t=139.4s
+HHO trial 10: P=503.66 kW  Vv=0  Iv=0  conv=2  evals=99  t=149.3s
