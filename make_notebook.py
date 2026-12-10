@@ -3,17 +3,17 @@ import nbformat as nbf
 
 md, code = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
 cells = [
-md("""# ANN–HHO on CIGRE LV Topology-3 (Chapter 3 Digital-Twin problem)
+md("""# ANN–HHO on CIGRE LV Topology-3 (digital-twin setpoint problem)
 
-PSO, HHO and ANN–HHO are compared on **the same** design-oriented digital twin as Chapter 3:
+PSO, HHO and ANN–HHO are compared on **the same** design-oriented digital twin as the published digital-twin study:
 same Topology-3 model, VSC setpoint problem (8 VSCs, 16 variables), four load scenarios,
 objective (24-h average imported power at MV0 + $10^{12}\\times$ violation penalties),
 voltage limits (0.95–1.05 pu), phase-current limits, variable limits
 ($P\\in[-1,1]$ pu, $Q\\in[-0.4,0.4]$ pu of $S_{max}$) and population/iteration budget
 ($N_{pop}=2$, $T=20$, design scenario = Scenario-4).
 
-Files: `model/` (copied PyDAE model, unchanged), `reference/` (read-only copy of the Ch3 results),
-`ann_hho_topo3.py` (DT evaluation + PSO/HHO copied verbatim, ANN–HHO new), `analysis.py`
+Files: `model/` (PyDAE model of the digital-twin study, unchanged), `reference/` (read-only copy of the published digital-twin results),
+`ann_hho_topo3.py` (DT evaluation + PSO/HHO copied verbatim, ANN–HHO added), `analysis.py`
 (validation, tables, figures), `results/`, `figures/`."""),
 
 md("## 1. Load the Topology-3 model"),
@@ -33,7 +33,7 @@ print('Phase-current limits (A):', {k: round(v, 1) for k, v in m.phase_limits.it
 print('Penalties:', m.voltage_penalty, m.current_penalty, '| monitored buses:', len(m.monitored_buses))"""),
 
 md("## 2. Load the four scenarios\n"
-   "Scenario-1…4 = `Case 0…3` of `cigre_lv.xlsx`. Uncoordinated operation (default setpoints, Q = 0, same droop as the optimised cases) is evaluated with the same 24-h simulation."),
+   "Scenario-1…4 = `Case 0…3` of `cigre_lv.xlsx`. The Base Case (default setpoints, Q = 0, same droop as the optimised cases; key `'Uncoord.'`) is evaluated with the same 24-h simulation."),
 code("""val = A.run_validation(A.load_trials())      # cached in results/validation.json
 pd.DataFrame({s: {k: v for k, v in val['Uncoord.'][s].items() if k in
              ('avg_p_kw','energy_kwh','v_viol_V','i_viol_A','feasible')} for s in A.SCEN})"""),
@@ -41,7 +41,7 @@ pd.DataFrame({s: {k: v for k, v in val['Uncoord.'][s].items() if k in
 md("## 3. PSO / HHO reference setup\n"
    "`run_pso_trial` and `run_hho_trial` are copied unchanged from `HHO_PSO_Sensitivity_Analysis.ipynb` "
    "(PSO: w = 0.85, c1 = c2 = 1.3; HHO: Lévy β = 1.5, rapid dives). "
-   "Check: the stored Chapter 3 setpoints, re-evaluated here, must reproduce the thesis values "
+   "Check: the stored setpoints of the published digital-twin study, re-evaluated here, reproduce the published values "
    "(HHO 503.70 kW and PSO 504.69 kW in Scenario-4; PSO residual 0.2 A in Scenario-2)."),
 code("""chk = {k: {s: {kk: val[k][s][kk] for kk in ('avg_p_kw','v_viol_V','i_viol_A','feasible')}
             for s in A.SCEN} for k in ('Ch3-HHO', 'Ch3-PSO')}
@@ -51,9 +51,9 @@ display(A.table_design(A.load_trials(), A.stored_reference()).loc[['HHO (Ch3 sto
 
 md("""## 4. ANN–HHO implementation
 The hawks are the 30 weights of a 4–4–2 tanh ANN shared by the eight VSCs. Its inputs are four static
-descriptors of each VSC, taken from the uncoordinated 24-h run of the design scenario (analogue of the
-EPSR inputs $V_{bus}, I_{bus}, P_{ref}, Q_{ref}$); its outputs are $(P, Q)$ scaled to the same limits.
-The three EPSR enhancements are kept: variance-based adaptive weights $\\alpha,\\beta,\\gamma$;
+descriptors of each VSC, taken from the Base-Case 24-h run of the design scenario (analogue of the
+inputs of the ANN controller in the published ANN–HHO study, $V_{bus}, I_{bus}, P_{ref}, Q_{ref}$); its outputs are $(P, Q)$ scaled to the same limits.
+The three ANN–HHO enhancements are kept: variance-based adaptive weights $\\alpha,\\beta,\\gamma$;
 normalised penalty $\\Omega=\\lambda\\,\\mathrm{viol}/(\\lVert W\\rVert+\\epsilon)$ ($\\lambda=10^{12}$, as the DT penalty,
 $\\epsilon=0.01$); gradient-informed boosting $E_{boost}=E\\,B(t)$ with $\\kappa=0.44$, $\\Delta_f^{th}=0.05$,
 $\\eta_G=0.6$, plus $\\mu\\lVert W\\rVert^2$ ($\\mu=10^{-4}$). Results are reported with the unchanged DT score."""),
@@ -95,7 +95,9 @@ md("## 7. Figures (saved as PDF and PNG in `figures/`)"),
 code("""fig1 = A.figure1(val)"""),
 code("""fig2 = A.figure2(trials)"""),
 
-md("## Verification checklist"),
+md("## Verification checklist\n"
+   "The first check compares the files in `reference/` with the original digital-twin project at the "
+   "local path given in the cell; where that project is not available, the check prints `False`."),
 code("""import hashlib, os
 src = r'E:/PhD/OFO_paper/HHO_&_PSO_Last_updated_Final_2/ACDC_CIGRE_PSO_HHO_CODES_DATA_V2'
 ref = dict(l.split(' *')[::-1] for l in open(m.HERE + '/reference/source_md5.txt').read().split(chr(10)) if l)

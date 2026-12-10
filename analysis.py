@@ -15,7 +15,7 @@ MARKER  = {'HHO': 'o', 'PSO': 's', 'ANN-HHO': '^'}
 SCEN    = list(m.SCENARIOS)                       # Scenario-1 ... Scenario-4
 RES, FIG = m.RESULTS_DIR, m.FIG_DIR
 
-# same look as the Chapter 3 DT figures (matplotlib default font, dotted grid)
+# same look as the figures of the digital-twin study (matplotlib default font, dotted grid)
 STYLE = {'font.size': 12, 'axes.labelsize': 13, 'axes.titlesize': 12,
          'legend.fontsize': 10, 'xtick.labelsize': 12, 'ytick.labelsize': 12}
 
@@ -24,7 +24,7 @@ def load_trials():
     return {a: json.load(open(os.path.join(RES, f'trials_{a}.json'))) for a in METHODS}
 
 def stored_reference():
-    """The original Chapter 3 runs (read-only copy)."""
+    """Stored HHO/PSO runs of the published digital-twin study (read-only reference copy)."""
     d = json.load(open(os.path.join(m.HERE, 'reference', 'trials_pop2_iter20.json')))
     return {a: [r for r in d if r['algo'] == a] for a in ('HHO', 'PSO')}
 
@@ -39,8 +39,10 @@ def feasible(r):
 
 
 def run_validation(trials, force=False):
-    """Every final setpoint (10 per method) + uncoordinated + the original Ch3
-    setpoints, evaluated over 24 h in the four scenarios. Cached in results/."""
+    """Every final setpoint (10 per method), the Base Case (key 'Uncoord.': default
+    setpoints, Q = 0, droop active) and the published digital-twin setpoints
+    (keys 'Ch3-HHO', 'Ch3-PSO'), evaluated over 24 h in the four scenarios.
+    Cached in results/."""
     f = os.path.join(RES, 'validation.json')
     if os.path.exists(f) and not force:
         return json.load(open(f))

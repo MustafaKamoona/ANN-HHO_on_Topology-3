@@ -1,11 +1,10 @@
 """
-ANN-HHO on CIGRE LV Topology-3 (Chapter 3 Digital Twin problem).
+ANN-HHO on CIGRE LV Topology-3 (digital-twin VSC setpoint problem).
 
 The model, scenarios, objective, constraints, variable limits and the PSO/HHO
-reference implementations are copied unchanged from the original DT project:
-    E:/PhD/OFO_paper/HHO_&_PSO_Last_updated_Final_2/ACDC_CIGRE_PSO_HHO_CODES_DATA_V2
-    (HHO_PSO_Sensitivity_Analysis.ipynb, cell 3)
-Only the evaluation counter and the ANN-HHO trial function are new.
+reference implementations are taken unchanged from the implementation of the
+published digital-twin study (notebook HHO_PSO_Sensitivity_Analysis.ipynb, cell 3).
+Only the evaluation counter and the ANN-HHO trial function are added here.
 """
 import os
 import sys
@@ -65,7 +64,8 @@ current_penalty = 1e12
 V_min, V_max    = 0.95, 1.05
 POP, ITERS      = 2, 20                     # compact setting used in the DT study
 
-# uncoordinated operation (thesis "no coordination"): default P, Q = 0
+# Base Case: default active-power setpoints p_pu with Q = 0, evaluated with the
+# converter droop control active (stored under the key 'Uncoord.' in results/)
 X_UNCOORD = np.array([v for vsc in vscs for v in (vsc['p_pu'], 0.0)])
 
 N_EVALS = 0                                 # counts 24-h digital-twin evaluations
@@ -336,18 +336,20 @@ def run_pso_trial(model, params, vscs, load,
             'x_best': gbest_pos.tolist()}
 
 
-# ── ANN-HHO (new) ──────────────────────────────────────────────────────────
+# ── ANN-HHO ────────────────────────────────────────────────────────────────
 # The hawks are the weights W of a small ANN; the ANN maps a static descriptor
 # of each VSC to its (P, Q) setpoint, so the result is still ONE fixed 16-element
 # setpoint vector inside the same limits (P in [-1, 1] pu, Q in [-0.4, 0.4] pu).
-# Structure 4-H-2 with tanh units, shared by the eight VSCs (EPSR: 4 inputs).
+# Structure 4-H-2 with tanh units, shared by the eight VSCs (four inputs, as the
+# ANN controller of the published ANN-HHO study).
 ANN_IN, ANN_H, ANN_OUT = 4, 4, 2
 ANN_DIM = ANN_IN * ANN_H + ANN_H + ANN_H * ANN_OUT + ANN_OUT
 W_BOUNDS = (-2.0, 2.0)
 
 def ann_features(model, params, load):
-    """Static per-VSC descriptors from the uncoordinated 24-h run of the design
-    scenario (the ANN analogue of the EPSR inputs V_bus, I_bus, P_ref, Q_ref):
+    """Static per-VSC descriptors from the Base-Case 24-h run of the design
+    scenario (the setpoint-problem analogue of the inputs V_bus, I_bus, P_ref, Q_ref
+    of the ANN controller in the published ANN-HHO study):
       1. minimum phase-voltage magnitude at the VSC AC bus (pu)
       2. maximum feeder-head phase current of its area / limit
       3. VSC rating S_max / 150 kVA
@@ -405,7 +407,8 @@ def run_ann_hho_trial(model, params, vscs, load,
                       monitored_buses, num_hawks, max_iter, feats,
                       kappa=0.44, df_th=0.05, eta_G=0.6,
                       lam=1e12, eps=0.01, mu=1e-4, w_floor=0.05, c_grad=0.05):
-    """HHO with the three ANN-HHO enhancements of the EPSR paper:
+    """HHO with the three ANN-HHO enhancements of the published ANN-HHO study
+    (Electric Power Systems Research):
        (i) variance-based adaptive weights alpha, beta, gamma,
        (ii) ANN-weight-normalised constraint penalty Omega = lam*viol/(||W||+eps),
        (iii) gradient-informed energy boosting E_boost = E_base * B(t).
